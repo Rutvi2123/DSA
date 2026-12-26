@@ -1,0 +1,17 @@
+s = "programming"
+freq = {}
+
+for i in s:
+    if i in freq:
+        freq[i]+=1
+    else:
+        freq[i]=1
+
+max_freq = 0
+max_char = " "
+for ch in freq:
+    if freq[ch]> max_freq:
+        max_freq = freq[ch]
+        max_char = ch 
+
+print(max_char,max_freq)
